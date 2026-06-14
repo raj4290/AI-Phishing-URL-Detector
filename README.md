@@ -1,17 +1,26 @@
-# AI Phishing URL Detector
+AI Phishing URL Detector v5.0
 
-Python-based phishing URL detection tool.
+A Python-based cybersecurity tool that analyzes URLs and identifies potential phishing threats using heuristic analysis, SSL validation, domain age checking, and VirusTotal integration.
 
-## Features
-- URL Risk Analysis
-- SSL Certificate Check
-- Domain Age Check
-- VirusTotal Integration
-- Multi URL Scanner
-- Export Reports
-- Scan History
-- Statistics Dashboard
+Features
 
-## Run
+* URL Risk Scoring Engine
+* SSL Certificate Validation
+* Domain Age Analysis
+* VirusTotal API Integration
+* Multi-URL Scanning
+* Scan History Tracking
+* Threat Statistics Dashboard
+* Security Rating System
+* Exportable Security Reports
+* Dark-Themed Cybersecurity GUI
 
-python gui_scanner.py
+Technologies Used
+
+* Python
+* Tkinter
+* Regex
+* SSL
+* VirusTotal API
+* Threading
+* JSON
